@@ -1,0 +1,14 @@
+Word          Frequency
+=========================
+a                 1
+again             1
+count             1
+for               1
+frequency         1
+hello             4
+is                1
+test              4
+text              2
+this              1
+word              1
+world             1
